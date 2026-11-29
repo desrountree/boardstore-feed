@@ -5,7 +5,7 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Fri, 27 Nov 2026 07:20:06 +1000</lastBuildDate>
+	<lastBuildDate>Mon, 30 Nov 2026 08:11:29 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
 	<item>
 		<title><![CDATA[Baker Shirt Where My Dogs At Blue/White - $139.99]]></title>
@@ -63,14 +63,6 @@
 		<description><![CDATA[Baker - $159.99]]></description>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02262.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Baker Deck Theotis Beasley Hey Theotis! 8.25 Inch Width - $159.99]]></title>
-		<link>https://www.boardstore.com.au/baker-deck-theotis-beasley-hey-theotis-8.25-inch-w</link>
-		<guid isPermaLink="false"><![CDATA[03-01-02264]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02264.jpg" medium="image" />
 	</item>
 	<item>
 		<title><![CDATA[Baker Deck Sully Cormier Crud Life Deck 8.25 Inch Width - $159.99]]></title>
@@ -153,14 +145,6 @@
 		<description><![CDATA[Baker - $159.99]]></description>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02276.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Baker Deck Kevin Long Brand Logo Dots 8.25 Inch Width - $159.99]]></title>
-		<link>https://www.boardstore.com.au/baker-deck-kevin-long-brand-logo-dots-8.25-inch-wi</link>
-		<guid isPermaLink="false"><![CDATA[03-01-02277]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02277.jpg" medium="image" />
 	</item>
 	<item>
 		<title><![CDATA[Baker Deck Brand Logo Loosey 8.5 Inch Width - $159.99]]></title>
@@ -327,6 +311,22 @@
 		<description><![CDATA[Cockroach - $64.99]]></description>
 		<category><![CDATA[Short Sleeve]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/CTBLAC-.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Ace Bolts 1 inch Allen Gold - $14.99]]></title>
+		<link>https://www.boardstore.com.au/ace-bolts-1-inch-allen-gold</link>
+		<guid isPermaLink="false"><![CDATA[acehar.ba.g.02]]></guid>
+		<description><![CDATA[Ace - $14.99]]></description>
+		<category><![CDATA[Bolts]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/acehar.ba.g.02.webp" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Ace Bolts 1 inch Allen Silver - $14.99]]></title>
+		<link>https://www.boardstore.com.au/ace-bolts-1-inch-allen-silver</link>
+		<guid isPermaLink="false"><![CDATA[acehar.ba.s.02]]></guid>
+		<description><![CDATA[Ace - $14.99]]></description>
+		<category><![CDATA[Bolts]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/acehar.ba.s.02.webp" medium="image" />
 	</item>
 </channel>
 </rss>
