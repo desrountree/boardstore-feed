@@ -5,8 +5,16 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Wed, 02 Dec 2026 07:29:11 +1000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 07:28:17 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
+	<item>
+		<title><![CDATA[Independent Phone Cone Built To Grind - $49.99]]></title>
+		<link>https://www.boardstore.com.au/independent-phone-cone-built-to-grind</link>
+		<guid isPermaLink="false"><![CDATA[100001055]]></guid>
+		<description><![CDATA[Independent - $49.99]]></description>
+		<category><![CDATA[Accessories]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/100001055.webp" medium="image" />
+	</item>
 	<item>
 		<title><![CDATA[Baker Shirt Where My Dogs At Blue/White - $139.99]]></title>
 		<link>https://www.boardstore.com.au/baker-shirt-where-my-dogs-at-blue-white</link>
@@ -33,116 +41,158 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-30-02202..jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Grizzly Complete Seoul Bear Blue 8.0 - $129.99]]></title>
+		<title><![CDATA[Grizzly Complete Seoul Bear Blue 8.0 - $116.99]]></title>
 		<link>https://www.boardstore.com.au/grizzly-complete-seoul-bear-blue-8.0</link>
 		<guid isPermaLink="false"><![CDATA[gricom.1.01]]></guid>
-		<description><![CDATA[Grizzly - $129.99]]></description>
+		<description><![CDATA[Grizzly - $116.99]]></description>
+		<wasPrice>129.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/gricom.1.01.webp" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Grizzly Complete Seoul Bear White 8.25 - $129.99]]></title>
+		<title><![CDATA[Grizzly Complete Seoul Bear White 8.25 - $116.99]]></title>
 		<link>https://www.boardstore.com.au/grizzly-complete-seoul-bear-white-8.25</link>
 		<guid isPermaLink="false"><![CDATA[gricom.1.02]]></guid>
-		<description><![CDATA[Grizzly - $129.99]]></description>
+		<description><![CDATA[Grizzly - $116.99]]></description>
+		<wasPrice>129.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/gricom.1.02.webp" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Grizzly Complete G-Rose Black 8.0 - $129.99]]></title>
+		<title><![CDATA[Grizzly Complete G-Rose Black 8.0 - $116.99]]></title>
 		<link>https://www.boardstore.com.au/grizzly-complete-g-rose-black-8.0</link>
 		<guid isPermaLink="false"><![CDATA[gricom.1.03]]></guid>
-		<description><![CDATA[Grizzly - $129.99]]></description>
+		<description><![CDATA[Grizzly - $116.99]]></description>
+		<wasPrice>129.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/gricom.1.03.webp" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Sully Cormier Crud Life Deck 8.25 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Sully Cormier Crud Life Deck 8.25 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-sully-cormier-crud-life-deck-8.25-inch</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02265]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02265.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Casper Brooker You Bastard Deck 8.475 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Casper Brooker You Bastard Deck 8.475 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-casper-brooker-you-bastard-deck-8.475-i</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02266]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02266.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Sammy Baca 10 Toes 8.25 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Sammy Baca 10 Toes 8.25 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-sammy-baca-10-toes-8.25-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02267]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02267.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Riley Hawk Fortunes Fool 8.25 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Riley Hawk Fortunes Fool 8.25 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-riley-hawk-fortunes-fool-8.25-inch-widt</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02268]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02268.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck T-Funk Fortune's Fool 8.75 Inch Width - $169.99]]></title>
+		<title><![CDATA[Baker Deck T-Funk Fortune's Fool 8.75 Inch Width - $152.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-t-funk-fortunes-fool-8.75-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02270]]></guid>
-		<description><![CDATA[Baker - $169.99]]></description>
+		<description><![CDATA[Baker - $152.99]]></description>
+		<wasPrice>169.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02270.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Elissa Steamer Airheads Board 8.75 Inch Width - $179.99]]></title>
+		<title><![CDATA[Baker Deck Elissa Steamer Airheads Board 8.75 Inch Width - $161.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-elissa-steamer-airheads-board-8.75-inch</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02271]]></guid>
-		<description><![CDATA[Baker - $179.99]]></description>
+		<description><![CDATA[Baker - $161.99]]></description>
+		<wasPrice>179.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Old School & Shaped]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02271.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Andrew Reynolds Airheads Board 9.25 Inch Width - $179.99]]></title>
+		<title><![CDATA[Baker Deck Andrew Reynolds Airheads Board 9.25 Inch Width - $161.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-andrew-reynolds-airheads-board-9.25-inc</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02272]]></guid>
-		<description><![CDATA[Baker - $179.99]]></description>
+		<description><![CDATA[Baker - $161.99]]></description>
+		<wasPrice>179.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Old School & Shaped]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02272.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Kevin Long Airheads Board 9.5 Inch Width - $189.99]]></title>
+		<title><![CDATA[Baker Deck Kevin Long Airheads Board 9.5 Inch Width - $170.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-kevin-long-airheads-board-9.5-inch-widt</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02273]]></guid>
-		<description><![CDATA[Baker - $189.99]]></description>
+		<description><![CDATA[Baker - $170.99]]></description>
+		<wasPrice>189.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02273.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Casper Brooker Finish Him 8.5 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Casper Brooker Finish Him 8.5 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-casper-brooker-finish-him-8.5-inch-widt</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02275]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02275.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Jacopo Carozzi Brand Logo Dots 8.38 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Jacopo Carozzi Brand Logo Dots 8.38 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-jacopo-carozzi-brand-logo-dots-8.38-inc</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02276]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02276.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Brand Logo Loosey 8.5 Inch Width - $159.99]]></title>
+		<title><![CDATA[Baker Deck Brand Logo Loosey 8.5 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/baker-deck-brand-logo-loosey-8.5-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[03-01-02278]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
+		<description><![CDATA[Baker - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02278.jpg" medium="image" />
 	</item>
@@ -209,14 +259,6 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/03-95-0059.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Baker Deck Andrew Reynolds Katch1 8.38 Inch Width - $159.99]]></title>
-		<link>https://www.boardstore.com.au/baker-deck-andrew-reynolds-katch1-8.38-inch-width</link>
-		<guid isPermaLink="false"><![CDATA[03-01-02259]]></guid>
-		<description><![CDATA[Baker - $159.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/03-01-02259.jpg" medium="image" />
-	</item>
-	<item>
 		<title><![CDATA[Nike Tee Loose Universal Black - $59.99]]></title>
 		<link>https://www.boardstore.com.au/nike-tee-loose-universal-black</link>
 		<guid isPermaLink="false"><![CDATA[JA0086-045.]]></guid>
@@ -241,34 +283,46 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/BQ5448-110..jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Birdhouse Complete Vulture 10.25 Inch Width - $299.99]]></title>
+		<title><![CDATA[Birdhouse Complete Vulture 10.25 Inch Width - $269.99]]></title>
 		<link>https://www.boardstore.com.au/birdhouse-complete-vulture-10.25-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[006005162]]></guid>
-		<description><![CDATA[Birdhouse - $299.99]]></description>
+		<description><![CDATA[Birdhouse - $269.99]]></description>
+		<wasPrice>299.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Old School & Shaped]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/006005162.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Birdhouse Complete Skull Light Blue 8.25 Inch Width - $159.99]]></title>
+		<title><![CDATA[Birdhouse Complete Skull Light Blue 8.25 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/birdhouse-complete-skull-light-blue-8.25-inch-widt</link>
 		<guid isPermaLink="false"><![CDATA[006005165]]></guid>
-		<description><![CDATA[Birdhouse - $159.99]]></description>
+		<description><![CDATA[Birdhouse - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/006005165.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Birdhouse Complete Skull Red 8.5 Inch Width - $159.99]]></title>
+		<title><![CDATA[Birdhouse Complete Skull Red 8.5 Inch Width - $143.99]]></title>
 		<link>https://www.boardstore.com.au/birdhouse-complete-skull-red-8.5-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[006005166]]></guid>
-		<description><![CDATA[Birdhouse - $159.99]]></description>
+		<description><![CDATA[Birdhouse - $143.99]]></description>
+		<wasPrice>159.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/006005166.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Birdhouse Complete Skull 2 9.75 Inch Width - $299.99]]></title>
+		<title><![CDATA[Birdhouse Complete Skull 2 9.75 Inch Width - $269.99]]></title>
 		<link>https://www.boardstore.com.au/birdhouse-complete-skull-2-9.75-inch-width</link>
 		<guid isPermaLink="false"><![CDATA[006005160]]></guid>
-		<description><![CDATA[Birdhouse - $299.99]]></description>
+		<description><![CDATA[Birdhouse - $269.99]]></description>
+		<wasPrice>299.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Old School & Shaped]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/006005160.jpg" medium="image" />
 	</item>
@@ -305,26 +359,35 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/CTBLAC-.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Ace Bolts 1 inch Allen Gold - $14.99]]></title>
+		<title><![CDATA[Ace Bolts 1 inch Allen Gold - $13.49]]></title>
 		<link>https://www.boardstore.com.au/ace-bolts-1-inch-allen-gold</link>
 		<guid isPermaLink="false"><![CDATA[acehar.ba.g.02]]></guid>
-		<description><![CDATA[Ace - $14.99]]></description>
+		<description><![CDATA[Ace - $13.49]]></description>
+		<wasPrice>14.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Bolts]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/acehar.ba.g.02.webp" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Ace Bolts 1 inch Allen Silver - $14.99]]></title>
+		<title><![CDATA[Ace Bolts 1 inch Allen Silver - $13.49]]></title>
 		<link>https://www.boardstore.com.au/ace-bolts-1-inch-allen-silver</link>
 		<guid isPermaLink="false"><![CDATA[acehar.ba.s.02]]></guid>
-		<description><![CDATA[Ace - $14.99]]></description>
+		<description><![CDATA[Ace - $13.49]]></description>
+		<wasPrice>14.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Bolts]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/acehar.ba.s.02.webp" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Foundation Complete 8.5 Circle F Radiate - $199.99]]></title>
+		<title><![CDATA[Foundation Complete 8.5 Circle F Radiate - $179.99]]></title>
 		<link>https://www.boardstore.com.au/foundation-complete-8.5-circle-f-radiate</link>
 		<guid isPermaLink="false"><![CDATA[foucom.263.cfr.8.5]]></guid>
-		<description><![CDATA[Foundation - $199.99]]></description>
+		<description><![CDATA[Foundation - $179.99]]></description>
+		<wasPrice>199.99</wasPrice>
+		<discountPercent>10</discountPercent>
+		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/foucom.263.cfr.8.5.png" medium="image" />
 	</item>
