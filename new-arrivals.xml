@@ -5,8 +5,16 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Fri, 04 Dec 2026 07:20:07 +1000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 07:20:06 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
+	<item>
+		<title><![CDATA[FP Insoles King Foam Elite High Ryan Decenzo (9-14) - $59.99]]></title>
+		<link>https://www.boardstore.com.au/fp-insoles-king-foam-elite-high-ryan-decenzo-9-14</link>
+		<guid isPermaLink="false"><![CDATA[fp.02.kfe7.d3]]></guid>
+		<description><![CDATA[Footprint - $59.99]]></description>
+		<category><![CDATA[Insoles]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/fp.02.kfe7.d3.webp" medium="image" />
+	</item>
 	<item>
 		<title><![CDATA[Spitfire Tee Lil Bighead Fill Charcoal/Red - $64.99]]></title>
 		<link>https://www.boardstore.com.au/spitfire-tee-lil-bighead-fill-charcoal-red</link>
@@ -320,14 +328,6 @@
 		<description><![CDATA[Antihero - $179.99]]></description>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/002008061.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Krooked Complete Skull Sword Red 8.5 Inch Width - $179.99]]></title>
-		<link>https://www.boardstore.com.au/krooked-complete-skull-sword-red-8.5-inch-width</link>
-		<guid isPermaLink="false"><![CDATA[003005217]]></guid>
-		<description><![CDATA[Krooked - $179.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/003005217.jpg" medium="image" />
 	</item>
 </channel>
 </rss>
