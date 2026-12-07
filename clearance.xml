@@ -5,7 +5,7 @@
 	<link>https://www.boardstore.com.au/clearance/</link>
 	<description>Clearance stock at Boardstore, cheapest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Mon, 07 Dec 2026 09:19:28 +1000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 07:20:26 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/clearance.xml" rel="self" type="application/rss+xml" />
 	<item>
 		<title><![CDATA[Traffic Beanie Script Royal - $20.00]]></title>
@@ -30,6 +30,18 @@
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/etetee.019.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Eternal Youth Tee Infinity Black - $23.99]]></title>
+		<link>https://www.boardstore.com.au/eternal-youth-tee-infinity-black</link>
+		<guid isPermaLink="false"><![CDATA[etetee.1.y.ib.]]></guid>
+		<description><![CDATA[Eternal Skateboards - $23.99 - was $39.99 - 40% off]]></description>
+		<wasPrice>39.99</wasPrice>
+		<discountPercent>40</discountPercent>
+		<category><![CDATA[Sale]]></category>
+		<category><![CDATA[Short Sleeve]]></category>
+		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/etetee.1.y.ib..png" medium="image" />
 	</item>
 	<item>
 		<title><![CDATA[UMA Tote Bag Squarecurrant - $23.99]]></title>
@@ -514,21 +526,9 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/bactee.005..png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Crupie Tee TL 92 White - $29.99]]></title>
-		<link>https://www.boardstore.com.au/crupie-tee-tl-92-white</link>
-		<guid isPermaLink="false"><![CDATA[crutee.92]]></guid>
-		<description><![CDATA[Crupie - $29.99 - was $59.99 - 50% off]]></description>
-		<wasPrice>59.99</wasPrice>
-		<discountPercent>50</discountPercent>
-		<category><![CDATA[Short Sleeve]]></category>
-		<category><![CDATA[Sale]]></category>
-		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/crutee.92.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Crupie Wheels 51mm JAPN - $29.99]]></title>
-		<link>https://www.boardstore.com.au/crupie-wheels-51mm-japn</link>
-		<guid isPermaLink="false"><![CDATA[cruwhe.japn.51]]></guid>
+		<title><![CDATA[Crupie Wheels 51mm Delta Tiago Lemos - $29.99]]></title>
+		<link>https://www.boardstore.com.au/crupie-wheels-51mm-delta-tiago-lemos</link>
+		<guid isPermaLink="false"><![CDATA[cruwhe.d.51]]></guid>
 		<description><![CDATA[Crupie - $29.99 - was $54.99 - 45% off]]></description>
 		<wasPrice>54.99</wasPrice>
 		<discountPercent>45</discountPercent>
@@ -536,12 +536,12 @@
 		<category><![CDATA[Street, Park & Vert]]></category>
 		<category><![CDATA[Crupie]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/cruwhe.japn.51.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/cruwhe.d.51.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Crupie Wheels 52mm Skola - $29.99]]></title>
-		<link>https://www.boardstore.com.au/crupie-wheels-52mm-skola</link>
-		<guid isPermaLink="false"><![CDATA[cruwhe.sk.52]]></guid>
+		<title><![CDATA[Crupie Wheels 51mm Skola - $29.99]]></title>
+		<link>https://www.boardstore.com.au/crupie-wheels-51mm-skola</link>
+		<guid isPermaLink="false"><![CDATA[cruwhe.sk.51]]></guid>
 		<description><![CDATA[Crupie - $29.99 - was $49.99 - 40% off]]></description>
 		<wasPrice>49.99</wasPrice>
 		<discountPercent>40</discountPercent>
@@ -549,60 +549,60 @@
 		<category><![CDATA[Street, Park & Vert]]></category>
 		<category><![CDATA[Crupie]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/cruwhe.sk.52.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/cruwhe.sk.51.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Hopps Tee Quartersnacks Street Composite Light Blue - $34.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-tee-quartersnacks-street-composite-light-blu</link>
-		<guid isPermaLink="false"><![CDATA[hoptee.1.qssc.lb.]]></guid>
+		<title><![CDATA[Traffic Tee Script Logo Dove Grey - $32.99]]></title>
+		<link>https://www.boardstore.com.au/traffic-tee-script-logo-dove-grey</link>
+		<guid isPermaLink="false"><![CDATA[tratee.1.sl.g]]></guid>
+		<description><![CDATA[Traffic Skateboards - $32.99 - was $54.99 - 40% off]]></description>
+		<wasPrice>54.99</wasPrice>
+		<discountPercent>40</discountPercent>
+		<category><![CDATA[Short Sleeve]]></category>
+		<category><![CDATA[Sale]]></category>
+		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/tratee.1.sl.g.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Hopps Tee Abstract Sun Logo Navy - $34.99]]></title>
+		<link>https://www.boardstore.com.au/hopps-tee-abstract-sun-logo-navy</link>
+		<guid isPermaLink="false"><![CDATA[hoptee.2.01.]]></guid>
 		<description><![CDATA[Hopps Skateboards - $34.99 - was $69.99 - 50% off]]></description>
 		<wasPrice>69.99</wasPrice>
 		<discountPercent>50</discountPercent>
 		<category><![CDATA[Short Sleeve]]></category>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hoptee.1.qssc.lb..jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/hoptee.2.01..png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Hopps Tee Abstract Barker Heather Grey - $34.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-tee-abstract-barker-heather-grey</link>
-		<guid isPermaLink="false"><![CDATA[hoptee.2.06.]]></guid>
+		<title><![CDATA[Hopps Tee Underground Creeper Black - $34.99]]></title>
+		<link>https://www.boardstore.com.au/hopps-tee-underground-creeper-black</link>
+		<guid isPermaLink="false"><![CDATA[hoptee.2.50.]]></guid>
 		<description><![CDATA[Hopps Skateboards - $34.99 - was $69.99 - 50% off]]></description>
 		<wasPrice>69.99</wasPrice>
 		<discountPercent>50</discountPercent>
 		<category><![CDATA[Short Sleeve]]></category>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hoptee.2.06..jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/hoptee.2.50..jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Hopps Tee Service Wear Black - $34.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-tee-service-wear-black</link>
-		<guid isPermaLink="false"><![CDATA[hoptee.2.56.]]></guid>
-		<description><![CDATA[Hopps Skateboards - $34.99 - was $69.99 - 50% off]]></description>
-		<wasPrice>69.99</wasPrice>
-		<discountPercent>50</discountPercent>
-		<category><![CDATA[Short Sleeve]]></category>
-		<category><![CDATA[Sale]]></category>
-		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hoptee.2.56..jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Colours Tee ODB Logo Black - $36.00]]></title>
-		<link>https://www.boardstore.com.au/colours-tee-odb-logo-black</link>
-		<guid isPermaLink="false"><![CDATA[coltee.2.l.b]]></guid>
+		<title><![CDATA[Colours Tee ODB Shimmy Shimmy Ya Portrait White - $36.00]]></title>
+		<link>https://www.boardstore.com.au/colours-tee-odb-shimmy-shimmy-ya-portrait-white</link>
+		<guid isPermaLink="false"><![CDATA[coltee.2.ssyp.w]]></guid>
 		<description><![CDATA[Colours Collectiv - $36.00 - was $59.99 - 40% off]]></description>
 		<wasPrice>59.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Short Sleeve]]></category>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/coltee.2.l.b.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/coltee.2.ssyp.w.png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Autobahn Wheels Dual Ultra Classic 53mm - $39.99]]></title>
-		<link>https://www.boardstore.com.au/autobahn-wheels-dual-ultra-classic-53mm</link>
-		<guid isPermaLink="false"><![CDATA[autowhe.duc.53]]></guid>
+		<title><![CDATA[Autobahn Wheels Dual Duro 100a 54mm - $39.99]]></title>
+		<link>https://www.boardstore.com.au/autobahn-wheels-dual-duro-ultra-54mm</link>
+		<guid isPermaLink="false"><![CDATA[autowhe.ddu.54]]></guid>
 		<description><![CDATA[Autobahn - $39.99 - was $79.99 - 50% off]]></description>
 		<wasPrice>79.99</wasPrice>
 		<discountPercent>50</discountPercent>
@@ -610,12 +610,12 @@
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Wheels Skateboards]]></category>
 		<category><![CDATA[Street, Park & Vert]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/autowhe.duc.53.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/autowhe.ddu.54.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Autobahn Wheels Dual Duro Classic 97a 52mm - $39.99]]></title>
-		<link>https://www.boardstore.com.au/autobahn-wheels-dual-ultra-classic-52mm-97a</link>
-		<guid isPermaLink="false"><![CDATA[autowhe.duc.52]]></guid>
+		<title><![CDATA[Autobahn Wheels Dual Duro 100a 51mm - $39.99]]></title>
+		<link>https://www.boardstore.com.au/autobahn-wheels-dual-duro-ultra-51mm-100a-white-cl</link>
+		<guid isPermaLink="false"><![CDATA[autowhe.ddu.51]]></guid>
 		<description><![CDATA[Autobahn - $39.99 - was $79.99 - 50% off]]></description>
 		<wasPrice>79.99</wasPrice>
 		<discountPercent>50</discountPercent>
@@ -623,50 +623,49 @@
 		<category><![CDATA[Street, Park & Vert]]></category>
 		<category><![CDATA[Autobahn]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/autowhe.duc.52.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/autowhe.ddu.51.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[The Portland Wheel Company 54mm (101a) The Standards V2 - $48.00]]></title>
-		<link>https://www.boardstore.com.au/tpwc-54mm-101a-the-standards-v2</link>
-		<guid isPermaLink="false"><![CDATA[tpwcwhe.tsv2.54]]></guid>
+		<title><![CDATA[TPWC 53mm (101a) Thrillers - $48.00]]></title>
+		<link>https://www.boardstore.com.au/tpwc-53mm-101a-thrillers</link>
+		<guid isPermaLink="false"><![CDATA[tpwcwhe.th.53]]></guid>
 		<description><![CDATA[TPWC - $48.00 - was $79.99 - 40% off]]></description>
 		<wasPrice>79.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Street, Park & Vert]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/tpwcwhe.tsv2.54.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/tpwcwhe.th.53.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Caliber Trucks RKP V2 10 44d Stone Ruby - $60.00]]></title>
-		<link>https://www.boardstore.com.au/caliber-trucks-rkp-v2-10-44d-stone-ruby</link>
-		<guid isPermaLink="false"><![CDATA[caltru.rkp.44.10.storub]]></guid>
-		<description><![CDATA[Caliber - $60.00 - was $139.99 - 57% off]]></description>
-		<wasPrice>139.99</wasPrice>
-		<discountPercent>57</discountPercent>
-		<category><![CDATA[Sale]]></category>
-		<category><![CDATA[Trucks Skateboards]]></category>
-		<category><![CDATA[Trucks Longboards]]></category>
-		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/caltru.rkp.44.10.storub.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Scram Deck 8.0 Longneck (assort. veneer) - $70.00]]></title>
-		<link>https://www.boardstore.com.au/scram-deck-8.0-longneck-assort.-veneer</link>
-		<guid isPermaLink="false"><![CDATA[scrdec.ln.8.0]]></guid>
-		<description><![CDATA[Scram Skates - $70.00 - was $139.99 - 50% off]]></description>
-		<wasPrice>139.99</wasPrice>
+		<title><![CDATA[Uma Hoodie Logo Kelly Green - $60.00]]></title>
+		<link>https://www.boardstore.com.au/uma-hoodie-logo-kelly-green</link>
+		<guid isPermaLink="false"><![CDATA[umahoo.002.]]></guid>
+		<description><![CDATA[Uma Landsleds - $60.00 - was $119.99 - 50% off]]></description>
+		<wasPrice>119.99</wasPrice>
 		<discountPercent>50</discountPercent>
+		<category><![CDATA[Clothing]]></category>
 		<category><![CDATA[Sale]]></category>
-		<category><![CDATA[Double Kick]]></category>
-		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
+		<category><![CDATA[Jumpers]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/scrdec.ln.8.0.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/umahoo.002..jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Uma Deck Abnormal Growth Maite Shaped 8.75 - $83.99]]></title>
-		<link>https://www.boardstore.com.au/uma-deck-abnormal-growth-maite-shaped-8.75</link>
-		<guid isPermaLink="false"><![CDATA[umadec.ang.m.8.7]]></guid>
+		<title><![CDATA[Dickies Pants Loose Straight Jamie Foy Brown - $69.00]]></title>
+		<link>https://www.boardstore.com.au/dickies-pants-loose-straight-jamie-foy-brown</link>
+		<guid isPermaLink="false"><![CDATA[DK012468.DESSAND.]]></guid>
+		<description><![CDATA[Dickies - $69.00 - was $114.99 - 40% off]]></description>
+		<wasPrice>114.99</wasPrice>
+		<discountPercent>40</discountPercent>
+		<category><![CDATA[Sale]]></category>
+		<category><![CDATA[Pants]]></category>
+		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/DK012468.DESSAND..png" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Uma Deck Abnormal Growth Maite 8.25 - $83.99]]></title>
+		<link>https://www.boardstore.com.au/uma-deck-abnormal-growth-maite-8.25</link>
+		<guid isPermaLink="false"><![CDATA[umadec.ang.m.8.2]]></guid>
 		<description><![CDATA[Uma Landsleds - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
@@ -674,12 +673,12 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Uma Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/umadec.ang.m.8.7.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/umadec.ang.m.8.2.png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Visit Deck 8.0 Hart Scrap - $83.99]]></title>
-		<link>https://www.boardstore.com.au/visit-deck-8.0-hart-scrap</link>
-		<guid isPermaLink="false"><![CDATA[visdec.1.hs.8.0]]></guid>
+		<title><![CDATA[Visit Deck 8.125 Gallant Scrap - $83.99]]></title>
+		<link>https://www.boardstore.com.au/visit-deck-8.125-gallant-scrap</link>
+		<guid isPermaLink="false"><![CDATA[visdec.1.gs.8.1]]></guid>
 		<description><![CDATA[Visit Skateboarding - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
@@ -687,24 +686,25 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/visdec.1.hs.8.0.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/visdec.1.gs.8.1.png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Visit Deck Hart Skull 8.0 - $83.99]]></title>
-		<link>https://www.boardstore.com.au/visit-deck-hart-skull-8.0</link>
-		<guid isPermaLink="false"><![CDATA[visdec.1.hsk.8.0]]></guid>
-		<description><![CDATA[Visit Skateboarding - $83.99 - was $139.99 - 40% off]]></description>
+		<title><![CDATA[Uma Deck Blocks 8.25 - $83.99]]></title>
+		<link>https://www.boardstore.com.au/uma-deck-blocks-8.25</link>
+		<guid isPermaLink="false"><![CDATA[umadec.3.b.8.2]]></guid>
+		<description><![CDATA[Uma Landsleds - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
+		<category><![CDATA[Uma Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/visdec.1.hsk.8.0.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/umadec.3.b.8.2.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Madrid x Labyrinth Deck Logo 3D Print 8.25 - $85.00]]></title>
-		<link>https://www.boardstore.com.au/madrid-x-labyrinth-deck-logo-3d-print-8.25</link>
-		<guid isPermaLink="false"><![CDATA[maddec.lab.log.8.2]]></guid>
+		<title><![CDATA[Madrid x Labyrinth Deck Logo 3D Print 8.0 - $85.00]]></title>
+		<link>https://www.boardstore.com.au/madrid-x-labyrinth-deck-logo-3d-print-8.0</link>
+		<guid isPermaLink="false"><![CDATA[maddec.lab.log.8.0]]></guid>
 		<description><![CDATA[Madrid - $85.00 - was $169.99 - 50% off]]></description>
 		<wasPrice>169.99</wasPrice>
 		<discountPercent>50</discountPercent>
@@ -712,55 +712,55 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/maddec.lab.log.8.2.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/maddec.lab.log.8.0.png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Traffic Deck Malaney's Hardware 8.0 - $89.99]]></title>
-		<link>https://www.boardstore.com.au/traffic-deck-malaneys-hardware-8.0</link>
-		<guid isPermaLink="false"><![CDATA[tradec.1.mh.8.0]]></guid>
+		<title><![CDATA[Traffic Deck Malaney's Hardware 7.75 - $89.99]]></title>
+		<link>https://www.boardstore.com.au/traffic-deck-malaneys-hardware-7.75</link>
+		<guid isPermaLink="false"><![CDATA[tradec.1.mh.7.7]]></guid>
 		<description><![CDATA[Traffic Skateboards - $89.99 - was $149.99 - 40% off]]></description>
 		<wasPrice>149.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/tradec.1.mh.8.0.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/tradec.1.mh.7.7.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Hopps Deck Hard Goods Brandi Tennis Ball 8.125 - $89.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-deck-hard-goods-brandi-tennis-ball-8.125</link>
-		<guid isPermaLink="false"><![CDATA[hopdec.1.b1.8.1]]></guid>
+		<title><![CDATA[Fancy Lad Deck Milksnake 8.25 - $89.99]]></title>
+		<link>https://www.boardstore.com.au/fancy-lad-deck-milksnake-8.25</link>
+		<guid isPermaLink="false"><![CDATA[fldec.ms.8.2]]></guid>
+		<description><![CDATA[Fancy Lad Skateboards - $89.99 - was $149.99 - 40% off]]></description>
+		<wasPrice>149.99</wasPrice>
+		<discountPercent>40</discountPercent>
+		<category><![CDATA[Sale]]></category>
+		<category><![CDATA[Double Kick]]></category>
+		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/fldec.ms.8.2.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Hopps Deck Abstract Series Brandi 8.25 Inch Width - $89.99]]></title>
+		<link>https://www.boardstore.com.au/hopps-deck-abstract-series-brandi-8.25-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[HOPDEC.2.AB.8.2]]></guid>
 		<description><![CDATA[Hopps Skateboards - $89.99 - was $149.99 - 40% off]]></description>
 		<wasPrice>149.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hopdec.1.b1.8.1.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/HOPDEC.2.AB.8.2.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Hopps Deck Abstract Series Sun Logo 8.25 Inch Width - $89.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-deck-abstract-series-sun-logo-8.25-inch-widt</link>
-		<guid isPermaLink="false"><![CDATA[hopdec.2.as.8.2]]></guid>
+		<title><![CDATA[Hopps Deck Abstract Series Williams 8.25 - $89.99]]></title>
+		<link>https://www.boardstore.com.au/hopps-deck-abstract-series-williams-8.25</link>
+		<guid isPermaLink="false"><![CDATA[hopdec.2.aw.8.2]]></guid>
 		<description><![CDATA[Hopps Skateboards - $89.99 - was $149.99 - 40% off]]></description>
 		<wasPrice>149.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hopdec.2.as.8.2.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Hopps Deck Labor Colab Barrier Orange/White 8.0 - $89.99]]></title>
-		<link>https://www.boardstore.com.au/hopps-deck-labor-colab-barrier-orange-white-8.0</link>
-		<guid isPermaLink="false"><![CDATA[hopdec.2.bow.8.0]]></guid>
-		<description><![CDATA[Hopps Skateboards - $89.99 - was $149.99 - 40% off]]></description>
-		<wasPrice>149.99</wasPrice>
-		<discountPercent>40</discountPercent>
-		<category><![CDATA[Sale]]></category>
-		<category><![CDATA[Double Kick]]></category>
-		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/hopdec.2.bow.8.0.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/hopdec.2.aw.8.2.jpg" medium="image" />
 	</item>
 </channel>
 </rss>
