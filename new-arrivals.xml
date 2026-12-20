@@ -5,8 +5,16 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Fri, 18 Dec 2026 07:20:06 +1000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 07:21:46 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
+	<item>
+		<title><![CDATA[Toy Machine Wheels 54mm Fists Colours C-Line - $69.99]]></title>
+		<link>https://www.boardstore.com.au/toy-machine-wheels-54mm-fists-colours-c-line</link>
+		<guid isPermaLink="false"><![CDATA[toywhe.11.fc.54]]></guid>
+		<description><![CDATA[Toy Machine - $69.99]]></description>
+		<category><![CDATA[Street, Park & Vert]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/toywhe.11.fc.54.jpg" medium="image" />
+	</item>
 	<item>
 		<title><![CDATA[Spitfire Tee X April Chrome Rose Navy - $64.99]]></title>
 		<link>https://www.boardstore.com.au/spitfire-tee-x-april-chrome-rose-navy</link>
@@ -321,14 +329,6 @@
 		<description><![CDATA[Passport - $79.99]]></description>
 		<category><![CDATA[Short Sleeve]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/ppt.spot.wht..webp" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Passport Tee Ken Done Spot Black - $79.99]]></title>
-		<link>https://www.boardstore.com.au/passport-tee-ken-done-spot-black</link>
-		<guid isPermaLink="false"><![CDATA[ppt.spot.blk.]]></guid>
-		<description><![CDATA[Passport - $79.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/ppt.spot.blk..webp" medium="image" />
 	</item>
 </channel>
 </rss>
