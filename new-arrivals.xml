@@ -5,8 +5,16 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Wed, 23 Dec 2026 07:20:07 +1000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 07:20:08 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
+	<item>
+		<title><![CDATA[S-One S1 Helmet Lifer Chocolate Matte with Tan Straps - $109.99]]></title>
+		<link>https://www.boardstore.com.au/s-one-s1-helmet-lifer-chocolate-matte-with-tan-str</link>
+		<guid isPermaLink="false"><![CDATA[sonhel.lif.cm.00]]></guid>
+		<description><![CDATA[S1 Helmet Co - $109.99]]></description>
+		<category><![CDATA[Helmets]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/sonhel.lif.cm.00.webp" medium="image" />
+	</item>
 	<item>
 		<title><![CDATA[Toy Machine Complete 8.0 Experimental - $199.99]]></title>
 		<link>https://www.boardstore.com.au/toy-machine-complete-8.0-experimental</link>
@@ -30,6 +38,14 @@
 		<description><![CDATA[Independent - $139.99]]></description>
 		<category><![CDATA[Trucks Skateboards]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/100015013..jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Evolve Belt GT-007 All Terrain Belt 58T - $35.00]]></title>
+		<link>https://www.boardstore.com.au/evolve-belt-gt-007-all-terrain-belt-58t</link>
+		<guid isPermaLink="false"><![CDATA[ACGABEat07]]></guid>
+		<description><![CDATA[Evolve Skateboards - $35.00]]></description>
+		<category><![CDATA[Electric Skateboard Accessories & Parts]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/ACGABEat07.jpg" medium="image" />
 	</item>
 	<item>
 		<title><![CDATA[Globe Wheels Conical Cruiser 70mm 83a Clear Amber - $69.99]]></title>
@@ -311,22 +327,6 @@
 		<description><![CDATA[Ace - $59.99]]></description>
 		<category><![CDATA[Beanies]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/acehat.26.04.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Ace Beanie Parts & Service Charcoal - $59.99]]></title>
-		<link>https://www.boardstore.com.au/ace-beanie-parts-service-charcoal</link>
-		<guid isPermaLink="false"><![CDATA[acehat.26.05]]></guid>
-		<description><![CDATA[Ace - $59.99]]></description>
-		<category><![CDATA[Beanies]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/acehat.26.05.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Ace Beanie Parts & Service Orange - $59.99]]></title>
-		<link>https://www.boardstore.com.au/ace-beanie-parts-service-orange</link>
-		<guid isPermaLink="false"><![CDATA[acehat.26.06]]></guid>
-		<description><![CDATA[Ace - $59.99]]></description>
-		<category><![CDATA[Beanies]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/acehat.26.06.png" medium="image" />
 	</item>
 </channel>
 </rss>
