@@ -5,7 +5,7 @@
 	<link>https://www.boardstore.com.au/clearance/</link>
 	<description>Clearance stock at Boardstore, cheapest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Fri, 25 Dec 2026 07:20:34 +1000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 07:20:28 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/clearance.xml" rel="self" type="application/rss+xml" />
 	<item>
 		<title><![CDATA[Traffic Beanie Script Royal - $20.00]]></title>
@@ -686,9 +686,9 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/umahoo.028..jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[151 Deck 8.125 Too Loud For The Crowd - $83.99]]></title>
-		<link>https://www.boardstore.com.au/151-deck-8.125-too-loud-for-the-crowd</link>
-		<guid isPermaLink="false"><![CDATA[151dec.tlftc.8.1]]></guid>
+		<title><![CDATA[151 Deck 8.375 Too Loud For The Crowd - $83.99]]></title>
+		<link>https://www.boardstore.com.au/151-deck-8.375-too-loud-for-the-crowd</link>
+		<guid isPermaLink="false"><![CDATA[151dec.tlftc.8.3]]></guid>
 		<description><![CDATA[151 Skateboards - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
@@ -696,12 +696,12 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/151dec.tlftc.8.1.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/151dec.tlftc.8.3.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[The Killing Floor Deck 8.0 Black Cat - $83.99]]></title>
-		<link>https://www.boardstore.com.au/the-killing-floor-deck-8.0-black-cat</link>
-		<guid isPermaLink="false"><![CDATA[tkfdec.1.bc.8.0]]></guid>
+		<title><![CDATA[The Killing Floor Deck 8.25 Gray/Lehman - $83.99]]></title>
+		<link>https://www.boardstore.com.au/the-killing-floor-deck-8.25-gray-lehman</link>
+		<guid isPermaLink="false"><![CDATA[tkfdec.1.gl.8.2]]></guid>
 		<description><![CDATA[The Killing Floor - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
@@ -709,24 +709,24 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/tkfdec.1.bc.8.0.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/tkfdec.1.gl.8.2.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Visit Deck Logo 8.25 - $83.99]]></title>
-		<link>https://www.boardstore.com.au/visit-deck-logo-8.25</link>
-		<guid isPermaLink="false"><![CDATA[visdec.1.log.8.2]]></guid>
+		<title><![CDATA[Visit Deck Nautical 8.0 - $83.99]]></title>
+		<link>https://www.boardstore.com.au/visit-deck-nautical-8.0</link>
+		<guid isPermaLink="false"><![CDATA[visdec.1.nau.8.0]]></guid>
 		<description><![CDATA[Visit Skateboarding - $83.99 - was $139.99 - 40% off]]></description>
 		<wasPrice>139.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/visdec.1.log.8.2.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/visdec.1.nau.8.0.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Madrid x Labyrinth Deck Poster 8.0 - $85.00]]></title>
-		<link>https://www.boardstore.com.au/madrid-x-labyrinth-deck-poster-8.0</link>
-		<guid isPermaLink="false"><![CDATA[maddec.lab.pos.8.0]]></guid>
+		<title><![CDATA[Madrid x Labyrinth Deck Sarah 8.0 - $85.00]]></title>
+		<link>https://www.boardstore.com.au/madrid-x-labyrinth-deck-sarah-8.0</link>
+		<guid isPermaLink="false"><![CDATA[maddec.lab.sar.8.0]]></guid>
 		<description><![CDATA[Madrid - $85.00 - was $169.99 - 50% off]]></description>
 		<wasPrice>169.99</wasPrice>
 		<discountPercent>50</discountPercent>
@@ -734,31 +734,31 @@
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[8.0-8.5 Inch Decks]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/maddec.lab.pos.8.0.png" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/maddec.lab.sar.8.0.png" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Traffic Deck Malaney's Hardware 8.0 - $89.99]]></title>
-		<link>https://www.boardstore.com.au/traffic-deck-malaneys-hardware-8.0</link>
-		<guid isPermaLink="false"><![CDATA[tradec.1.mh.8.0]]></guid>
+		<title><![CDATA[Traffic Deck Stiener's Recliners 8.0 - $89.99]]></title>
+		<link>https://www.boardstore.com.au/traffic-deck-stieners-recliners-8.0</link>
+		<guid isPermaLink="false"><![CDATA[tradec.1.sr.8.0]]></guid>
 		<description><![CDATA[Traffic Skateboards - $89.99 - was $149.99 - 40% off]]></description>
 		<wasPrice>149.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/tradec.1.mh.8.0.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/tradec.1.sr.8.0.jpg" medium="image" />
 	</item>
 	<item>
-		<title><![CDATA[Fancy Lad Deck Milksnake 8.25 - $89.99]]></title>
-		<link>https://www.boardstore.com.au/fancy-lad-deck-milksnake-8.25</link>
-		<guid isPermaLink="false"><![CDATA[fldec.ms.8.2]]></guid>
-		<description><![CDATA[Fancy Lad Skateboards - $89.99 - was $149.99 - 40% off]]></description>
+		<title><![CDATA[Hopps Deck Hard Goods Brandi Tennis Ball 8.125 - $89.99]]></title>
+		<link>https://www.boardstore.com.au/hopps-deck-hard-goods-brandi-tennis-ball-8.125</link>
+		<guid isPermaLink="false"><![CDATA[hopdec.1.b1.8.1]]></guid>
+		<description><![CDATA[Hopps Skateboards - $89.99 - was $149.99 - 40% off]]></description>
 		<wasPrice>149.99</wasPrice>
 		<discountPercent>40</discountPercent>
 		<category><![CDATA[Sale]]></category>
 		<category><![CDATA[Double Kick]]></category>
 		<category><![CDATA[Clearance - EVERYTHING 40-90% OFF RIGHT HERE!]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/fldec.ms.8.2.jpg" medium="image" />
+		<media:content url="https://www.boardstore.com.au/assets/thumb/hopdec.1.b1.8.1.jpg" medium="image" />
 	</item>
 </channel>
 </rss>
