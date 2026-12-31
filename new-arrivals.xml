@@ -5,8 +5,24 @@
 	<link>https://www.boardstore.com.au/new_arrivals</link>
 	<description>Fresh stock at Boardstore, newest first.</description>
 	<language>en-au</language>
-	<lastBuildDate>Thu, 31 Dec 2026 07:20:07 +1000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 07:31:44 +1000</lastBuildDate>
 	<atom:link href="https://desrountree.github.io/boardstore-feed/new-arrivals.xml" rel="self" type="application/rss+xml" />
+	<item>
+		<title><![CDATA[April Tee Knockout Vintage Black - $79.99]]></title>
+		<link>https://www.boardstore.com.au/april-tee-knockout-vintage-black</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0051.]]></guid>
+		<description><![CDATA[April - $79.99]]></description>
+		<category><![CDATA[Short Sleeve]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0051..jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Tee Gridlock Vintage Black - $79.99]]></title>
+		<link>https://www.boardstore.com.au/april-tee-gridlock-vintage-black</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0028.]]></guid>
+		<description><![CDATA[April - $79.99]]></description>
+		<category><![CDATA[Short Sleeve]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0028..jpg" medium="image" />
+	</item>
 	<item>
 		<title><![CDATA[Zero Deck Kanaan Dern Lewandowski IV 8.5 Inch Width - $159.99]]></title>
 		<link>https://www.boardstore.com.au/zero-deck-kanaan-dern-lewandowski-iv-8.5-inch-widt</link>
@@ -88,12 +104,214 @@
 		<media:content url="https://www.boardstore.com.au/assets/thumb/11167.BAM.STRI.8.2.jpg" medium="image" />
 	</item>
 	<item>
+		<title><![CDATA[Santa Cruz Sticker Big SC 3.75 Inches Wide - $3.00]]></title>
+		<link>https://www.boardstore.com.au/santa-cruz-sticker-big-sc-3.75-inches-wide</link>
+		<guid isPermaLink="false"><![CDATA[SC.PROMO.BIGSC.STICK]]></guid>
+		<description><![CDATA[Santa Cruz - $3.00]]></description>
+		<category><![CDATA[Stickers]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/SC.PROMO.BIGSC.STICK.jpg" medium="image" />
+	</item>
+	<item>
 		<title><![CDATA[Zero Deck Ryan Sheckler Lewandowski IV 8.25 Inch Width - $159.99]]></title>
 		<link>https://www.boardstore.com.au/zero-deck-ryan-sheckler-lewandowski-iv-8.25-inch-w</link>
 		<guid isPermaLink="false"><![CDATA[11145.RS.8.25]]></guid>
 		<description><![CDATA[Zero - $159.99]]></description>
 		<category><![CDATA[Double Kick]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/11145.RS.8.25.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Abby Portner Ribbons 8.37 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-abby-portner-ribbons-8.37-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[PPD.AP.RIBB.8.3]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.AP.RIBB.8.3.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Abby Portner Snails Pace 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-abby-portner-snails-pace-8.5-inch-wi</link>
+		<guid isPermaLink="false"><![CDATA[PPD.AP.SP.8.5]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.AP.SP.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Abby Portner Snails Pace 8.87 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-abby-portner-snails-pace-8.87-inch-w</link>
+		<guid isPermaLink="false"><![CDATA[PPD.AP.SP.8.8]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.AP.SP.8.8.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Callum Paul Crying Cow 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-callum-paul-crying-cow-8.5-inch-widt</link>
+		<guid isPermaLink="false"><![CDATA[PPD.DC.COW.8.5]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.DC.COW.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Jack O'Grady Moto 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-jack-ogrady-moto-8.5-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[PPD.JOG.8.5]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.JOG.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Matlok Bennett-Jones Patched Up 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-matlok-bennett-jones-patched-up-8.5</link>
+		<guid isPermaLink="false"><![CDATA[PPD.MBJ.PU.8.5]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.MBJ.PU.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck Official Logo Softie Black 8.6 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-official-logo-softie-black-8.6-inch</link>
+		<guid isPermaLink="false"><![CDATA[PPD.OL.BLK.8.6]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Old School & Shaped]]></category>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.OL.BLK.8.6.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck You've Been Served Hammer & Nail 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-youve-been-served-hammer-nail-8.5-in</link>
+		<guid isPermaLink="false"><![CDATA[PPD.YBS.HN.8.5]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.YBS.HN.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Passport Deck You've Been Served L.C.A 8.12 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/passport-deck-youve-been-served-l.c.a-8.12-inch-wi</link>
+		<guid isPermaLink="false"><![CDATA[PPD.YBS.LCA.8.1]]></guid>
+		<description><![CDATA[Passport - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/PPD.YBS.LCA.8.1.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[WKND Deck Riley Pavey Myself 8.5 Inch Width - $169.99]]></title>
+		<link>https://www.boardstore.com.au/wknd-deck-riley-pavey-myself-8.5-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[W326058.8.5]]></guid>
+		<description><![CDATA[WKND - $169.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/W326058.8.5.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[WKND Deck Riley Pavey Myself 8.75 Inch Width - $169.99]]></title>
+		<link>https://www.boardstore.com.au/wknd-deck-riley-pavey-myself-8.75-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[W326058.8.75]]></guid>
+		<description><![CDATA[WKND - $169.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/W326058.8.75.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Yuto Horigome Stamp Red 8.38 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-yuto-horigome-stamp-red-8.38-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0001]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0001.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Shane Oneill Blue Flow 8.38 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-shane-oneill-blue-flow-8.38-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0003]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0003.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Shane Oneill Blue Flow 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-shane-oneill-blue-flow-8.5-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0004]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0004.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Kai Kishi Synth 8.25 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-kai-kishi-synth-8.25-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0010]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0010.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Rayssa Leal Night 8.0 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-rayssa-leal-night-8.0-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0011]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0011.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck OG Logo Purple 8.25 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-og-logo-purple-8.25-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0014]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0014.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck OG Logo Night 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-og-logo-night-8.5-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0015]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0015.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Twin OG Logo Green 8.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-twin-og-logo-green-8.5-inch-width</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0016]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0016.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Guy Mariano Knockout 1990 Shape 9.6 Inch Width - $149.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-guy-mariano-knockout-1990-shape-9.6-inc</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0018]]></guid>
+		<description><![CDATA[April - $149.99]]></description>
+		<category><![CDATA[Old School & Shaped]]></category>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0018.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[April Deck Ronnie Kessner Biolume Mini 7.5 Inch Width - $139.99]]></title>
+		<link>https://www.boardstore.com.au/april-deck-ronnie-kessner-biolume-mini-7.5-inch-wi</link>
+		<guid isPermaLink="false"><![CDATA[AP-Q426-AU-HG-0020]]></guid>
+		<description><![CDATA[April - $139.99]]></description>
+		<category><![CDATA[Double Kick]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/AP-Q426-AU-HG-0020.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Stance Socks The Storm Trooper Crew US 9-12 - $29.99]]></title>
+		<link>https://www.boardstore.com.au/stance-socks-the-storm-trooper-crew-us-9-12</link>
+		<guid isPermaLink="false"><![CDATA[A5556A25THE.L]]></guid>
+		<description><![CDATA[Stance - $29.99]]></description>
+		<category><![CDATA[Socks]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/A5556A25THE.L.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Stance Socks Die Up Crew Black US 9-12 - $24.99]]></title>
+		<link>https://www.boardstore.com.au/stance-socks-die-up-crew-black-us-9-12</link>
+		<guid isPermaLink="false"><![CDATA[A556D26DIE.blk]]></guid>
+		<description><![CDATA[Stance - $24.99]]></description>
+		<category><![CDATA[Socks]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/A556D26DIE.blk.jpg" medium="image" />
+	</item>
+	<item>
+		<title><![CDATA[Stance Socks Lucas Crew US 9-12 - $29.99]]></title>
+		<link>https://www.boardstore.com.au/stance-socks-lucas-crew-us-9-12</link>
+		<guid isPermaLink="false"><![CDATA[A556D26LUC.blk]]></guid>
+		<description><![CDATA[Stance - $29.99]]></description>
+		<category><![CDATA[Socks]]></category>
+		<media:content url="https://www.boardstore.com.au/assets/thumb/A556D26LUC.blk.jpg" medium="image" />
 	</item>
 	<item>
 		<title><![CDATA[Carver Complete Surfskate Electric Acid C7 - $439.99]]></title>
@@ -110,223 +328,6 @@
 		<description><![CDATA[Carver - $429.99]]></description>
 		<category><![CDATA[Surfskates]]></category>
 		<media:content url="https://www.boardstore.com.au/assets/thumb/CARV.COM.EA.CX.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[S-One S1 Helmet Lifer Chocolate Matte with Tan Straps - $109.99]]></title>
-		<link>https://www.boardstore.com.au/s-one-s1-helmet-lifer-chocolate-matte-with-tan-str</link>
-		<guid isPermaLink="false"><![CDATA[sonhel.lif.cm.00]]></guid>
-		<description><![CDATA[S1 Helmet Co - $109.99]]></description>
-		<category><![CDATA[Helmets]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/sonhel.lif.cm.00.webp" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Pig Sticker Head Assorted Single - $4.99]]></title>
-		<link>https://www.boardstore.com.au/pig-sticker-head-assorted-single</link>
-		<guid isPermaLink="false"><![CDATA[pigsti.264.pha]]></guid>
-		<description><![CDATA[Pig - $4.99]]></description>
-		<category><![CDATA[Stickers]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/pigsti.264.pha.webp" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Complete 8.0 Experimental - $199.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-complete-8.0-experimental</link>
-		<guid isPermaLink="false"><![CDATA[toycom.264.e.8.0]]></guid>
-		<description><![CDATA[Toy Machine - $199.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toycom.264.e.8.0.webp" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Complete 8.0 Spontaneous Combustion - $199.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-complete-8.0-spontaneous-combustion</link>
-		<guid isPermaLink="false"><![CDATA[toycom.264.sc.8.0]]></guid>
-		<description><![CDATA[Toy Machine - $199.99]]></description>
-		<category><![CDATA[Double Kick]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toycom.264.sc.8.0.webp" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Independent Trucks Stage 11 Hollow Silver 159 (8.75 Inch Width) - $139.99]]></title>
-		<link>https://www.boardstore.com.au/independent-trucks-stage-11-hollow-silver-159-8.75</link>
-		<guid isPermaLink="false"><![CDATA[100015013.]]></guid>
-		<description><![CDATA[Independent - $139.99]]></description>
-		<category><![CDATA[Trucks Skateboards]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/100015013..jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Evolve Belt GT-007 All Terrain Belt 58T - $35.00]]></title>
-		<link>https://www.boardstore.com.au/evolve-belt-gt-007-all-terrain-belt-58t</link>
-		<guid isPermaLink="false"><![CDATA[ACGABEat07]]></guid>
-		<description><![CDATA[Evolve Skateboards - $35.00]]></description>
-		<category><![CDATA[Electric Skateboard Accessories & Parts]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/ACGABEat07.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Globe Wheels Conical Cruiser 70mm 83a Clear Amber - $69.99]]></title>
-		<link>https://www.boardstore.com.au/globe-wheels-conical-cruiser-70mm-83a-clear-amber</link>
-		<guid isPermaLink="false"><![CDATA[10125042.am.70]]></guid>
-		<description><![CDATA[Globe - $69.99]]></description>
-		<category><![CDATA[Wheels Cruisers]]></category>
-		<category><![CDATA[Wheels Longboards]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/10125042.am.70.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Trap Door Women's Crop Tee Logo White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/trap-door-womens-crop-tee-logo-white</link>
-		<guid isPermaLink="false"><![CDATA[traptee.p.01.wlw]]></guid>
-		<description><![CDATA[Trap Door - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/traptee.p.01.wlw.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Trap Door Women's Crop Tee Logo Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/trap-door-womens-crop-tee-logo-black</link>
-		<guid isPermaLink="false"><![CDATA[traptee.p.01.wlb]]></guid>
-		<description><![CDATA[Trap Door - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/traptee.p.01.wlb.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Women's Crop Tee Monster White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-womens-crop-tee-monster-white</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.wmw]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.wmw.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Women's Crop Tee Monster Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-womens-crop-tee-monster-black</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.wmb]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.wmb.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Women's Crop Tee Fists White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-womens-crop-tee-fists-white</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.wfw]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.wfw.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Women's Crop Tee Fists Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-womens-crop-tee-fists-black</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.wfb]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.wfb.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine L/S Tee Charred Cross V2 Black - $64.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-l-s-tee-charred-cross-v2-black</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.lsccv2b]]></guid>
-		<description><![CDATA[Toy Machine - $64.99]]></description>
-		<category><![CDATA[Long Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.lsccv2b.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine L/S Tee Bury the Hatchet Black - $64.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-l-s-tee-bury-the-hatchet-black</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.ls.bthb]]></guid>
-		<description><![CDATA[Toy Machine - $64.99]]></description>
-		<category><![CDATA[Long Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.ls.bthb.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Tee Charred Cross V2 White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-tee-charred-cross-v2-white</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.ccv2w]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.ccv2w.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine Tee Charred Cross V2 Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-tee-charred-cross-v2-black</link>
-		<guid isPermaLink="false"><![CDATA[toytee.p.ccv2b]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.p.ccv2b.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Toy Machine x Motorhead Tee Coal - $59.99]]></title>
-		<link>https://www.boardstore.com.au/toy-machine-x-motorhead-tee-coal</link>
-		<guid isPermaLink="false"><![CDATA[toytee.263.p.mh]]></guid>
-		<description><![CDATA[Toy Machine - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/toytee.263.p.mh.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Foundation Women's Crop Tee Star & Moon White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/foundation-womens-crop-tee-star-moon-white</link>
-		<guid isPermaLink="false"><![CDATA[foutee.15.smw]]></guid>
-		<description><![CDATA[Foundation - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/foutee.15.smw.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Foundation Women's Crop Tee Star & Moon Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/foundation-womens-crop-tee-star-moon-black</link>
-		<guid isPermaLink="false"><![CDATA[foutee.15.smb]]></guid>
-		<description><![CDATA[Foundation - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/foutee.15.smb.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Foundation Women's Crop Tee Girls Kick Ass White - $59.99]]></title>
-		<link>https://www.boardstore.com.au/foundation-womens-crop-tee-girls-kick-ass-white</link>
-		<guid isPermaLink="false"><![CDATA[foutee.15.gkaw]]></guid>
-		<description><![CDATA[Foundation - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/foutee.15.gkaw.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Foundation Women's Crop Tee Girls Kick Ass Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/foundation-womens-crop-tee-girls-kick-ass-black</link>
-		<guid isPermaLink="false"><![CDATA[foutee.15.gkab]]></guid>
-		<description><![CDATA[Foundation - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/foutee.15.gkab.jpg" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Flip Tee Tom's Friends Navy - $59.99]]></title>
-		<link>https://www.boardstore.com.au/flip-tee-toms-friends-navy</link>
-		<guid isPermaLink="false"><![CDATA[flitee.01.11]]></guid>
-		<description><![CDATA[Flip - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/flitee.01.11.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Flip Tee Tom's Friends Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/flip-tee-toms-friends-black</link>
-		<guid isPermaLink="false"><![CDATA[flitee.01.10]]></guid>
-		<description><![CDATA[Flip - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/flitee.01.10.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Flip Tee HKD Rast Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/flip-tee-hkd-rast-black</link>
-		<guid isPermaLink="false"><![CDATA[flitee.01.09]]></guid>
-		<description><![CDATA[Flip - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/flitee.01.09.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Flip Tee Cancelled Red - $59.99]]></title>
-		<link>https://www.boardstore.com.au/flip-tee-cancelled-red</link>
-		<guid isPermaLink="false"><![CDATA[flitee.01.08]]></guid>
-		<description><![CDATA[Flip - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/flitee.01.08.png" medium="image" />
-	</item>
-	<item>
-		<title><![CDATA[Flip Tee Cancelled Black - $59.99]]></title>
-		<link>https://www.boardstore.com.au/flip-tee-cancelled-black</link>
-		<guid isPermaLink="false"><![CDATA[flitee.01.07]]></guid>
-		<description><![CDATA[Flip - $59.99]]></description>
-		<category><![CDATA[Short Sleeve]]></category>
-		<media:content url="https://www.boardstore.com.au/assets/thumb/flitee.01.07.png" medium="image" />
 	</item>
 </channel>
 </rss>
